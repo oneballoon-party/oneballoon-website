@@ -4,8 +4,8 @@ date: 2026-12-02
 published_at: "2026-12-02T12:30:00+09:00"
 category: "졸업식 · 입학식 포토존"
 summary: "학교 체육관에 설치한 네이비·골드 사각 풍선 포토존입니다. 골드 별풍선, 2026 학사모 소품, 졸업생 캐릭터로 꾸몄습니다."
-cover_image: "/assets/uploads/school-gym-graduation-balloon-frame-lobby-mockup.jpg"
-cover_alt: "졸업생 캐릭터 입간판을 뺀 네이비·골드 사각 포토존의 학교 로비 배치 예시(AI 합성 시안)"
+cover_image: "/assets/uploads/school-gym-graduation-balloon-frame-lobby-navy-mockup.jpg"
+cover_alt: "남색 사각 풍선 프레임에 골드 별풍선과 작은 골드 풍선으로 포인트를 준 학교 로비 AI 합성 시안"
 gallery_heading: "학교 체육관 실제 설치 사진"
 gallery:
   - image: "/assets/uploads/school-gym-graduation-balloon-frame-wide.jpg"
@@ -32,6 +32,6 @@ seo_description: "학교 체육관 졸업식 포토존 실제 설치 사례. 네
 
 ## 체육관과 학교 로비에 어울리는 구성
 
-상단 대표 이미지는 같은 디자인을 학교 로비에 배치해 보고 캐릭터 입간판을 뺀 **AI 합성 시안**입니다. 실제 체육관 설치 사진은 아래에서 보실 수 있습니다. 행사 공간과 예산에 맞춰 풍선 색상, 간판 문구, 소품 구성을 조정할 수 있습니다.
+상단 대표 이미지는 큰 풍선을 남색으로 바꾸고 골드 별풍선과 작은 골드 풍선을 살린 학교 로비 **AI 합성 시안**입니다. 실제 체육관 설치 사진은 아래에서 보실 수 있습니다. 행사 공간과 예산에 맞춰 풍선 색상, 간판 문구, 소품 구성을 조정할 수 있습니다.
 
 서울·경기·인천 출장 설치가 가능합니다. 행사 일정과 예상 예산, 설치 공간 사진, 원하시는 색감이나 디자인을 함께 보내주시면 공간에 맞는 구성을 안내해 드립니다.
