@@ -4,16 +4,15 @@ date: 2026-12-09
 published_at: "2026-12-09T21:14:00+09:00"
 category: "팝업스토어 · 브랜드 행사"
 summary: "가로 6m × 깊이 3m 공간에 학과 소개, 학교 캐릭터, 체험 룰렛이 어우러진 학교 홍보 팝업부스입니다. 원벌룬앤파티는 쥬마뻴 현장 스태프로 참여했습니다."
-cover_image: "/assets/uploads/2026-12-09-incheon-school-promotion-pop-up-booth-wide.webp"
-cover_alt: "캐릭터 벽면부터 학교 로고까지 이어지는 가로 6m 학교 홍보 부스 전경"
+cover_image: "/assets/uploads/2026-12-09-incheon-school-promotion-pop-up-booth-angle.webp"
+cover_alt: "사선에서 본 학교 홍보 부스와 핑크 진열대"
 gallery_heading: "학교 홍보 팝업부스 현장 사진"
 gallery:
   - image: "/assets/uploads/2026-12-09-incheon-school-promotion-pop-up-booth-front.webp"
     alt: "학교 간판 아래로 학과 소개 벽면과 핑크 진열대가 보이는 부스 정면"
     portrait: true
-  - image: "/assets/uploads/2026-12-09-incheon-school-promotion-pop-up-booth-angle.webp"
-    alt: "사선에서 본 학교 홍보 부스와 핑크 진열대"
-    portrait: true
+  - image: "/assets/uploads/2026-12-09-incheon-school-promotion-pop-up-booth-wide.webp"
+    alt: "캐릭터 벽면부터 학교 로고까지 이어지는 가로 6m 학교 홍보 부스 전경"
   - image: "/assets/uploads/2026-12-09-incheon-school-promotion-pop-up-booth-departments.webp"
     alt: "학생 이미지와 학과별 키워드가 들어간 학과 소개 벽면"
     portrait: true
