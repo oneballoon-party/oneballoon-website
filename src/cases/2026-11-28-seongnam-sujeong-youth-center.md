@@ -4,7 +4,7 @@ date: 2026-11-28
 published_at: "2026-12-11T20:38:30+09:00"
 category: "기업 · 관공서 행사"
 region: "경기 성남"
-summary: "수정유스센터가 청소년과 함께한 32년을 영화 필름에 담은 개관식입니다. 원벌룬앤파티는 쥬마뻴 현장 스태프로 참여했습니다."
+summary: "수정유스센터가 청소년과 함께한 32년을 영화 필름에 담은 개관식입니다."
 cover_image: "/assets/uploads/2026-11-28-seongnam-sujeong-youth-center-entrance.webp"
 cover_alt: "레드카펫과 버건디 커튼이 있는 수정유스센터 공연장 입구 정면"
 gallery_heading: "수정유스센터 개관식 현장 사진"
