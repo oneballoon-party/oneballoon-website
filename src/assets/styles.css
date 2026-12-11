@@ -8,3 +8,11 @@
 .hero-case-list,.hero-case-item{display:block;width:100%;height:100%}
 .hero-case-item img{display:block;width:100%;min-height:420px;aspect-ratio:4/3;object-fit:cover;border-radius:18px}
 @media(max-width:800px){.hero-case-item img{min-height:300px}}
+
+/* Keep the theater marquee visible when the portrait cover is cropped. */
+.case-card img[src="/assets/uploads/2026-11-28-seongnam-sujeong-youth-center-entrance.webp"],
+.category-card-media img[src="/assets/uploads/2026-11-28-seongnam-sujeong-youth-center-entrance.webp"],
+.hero-panel img[src="/assets/uploads/2026-11-28-seongnam-sujeong-youth-center-entrance.webp"],
+.case-cover[src="/assets/uploads/2026-11-28-seongnam-sujeong-youth-center-entrance.webp"] {
+  object-position: center 14%;
+}
